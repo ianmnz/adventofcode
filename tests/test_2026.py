@@ -21,16 +21,16 @@ def test_day_02():
     assert res2 == 6_007, f"Part2 = {res2}"
 
 
-"""
 def test_day_03():
     from src.y2026.d03 import solve
 
     res1, res2 = solve(load_input_data(2026, 3))
 
-    assert res1 == -1, f"Part1 = {res1}"
-    assert res2 == -1, f"Part2 = {res2}"
+    assert res1 == 415, f"Part1 = {res1}"
+    assert res2 == 2_553, f"Part2 = {res2}"
 
 
+"""
 def test_day_04():
     from src.y2026.d04 import solve
 
